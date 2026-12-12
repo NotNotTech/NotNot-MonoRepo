@@ -48,7 +48,7 @@
 		<PackageReference Include="DiffPlex" Version="1.9.0" />
 
 		<!-- ASP.NET Core references for analyzer tests -->
-		<PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.0" />
+		<PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.15" />
 		<PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.0" />
 
 		<!-- Explicit System.Composition reference to resolve MSB3277 warnings -->
