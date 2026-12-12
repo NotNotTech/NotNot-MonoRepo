@@ -33,7 +33,7 @@
 		<PackageReference Include="FluentAssertions" Version="8.8.0" />
 
 		<!-- System.Text.Json for tests -->
-		<PackageReference Include="System.Text.Json" Version="10.0.0" />
+		<PackageReference Include="System.Text.Json" Version="10.0.16" />
 
 		<!-- Configuration for tests that bind merged JSON via IConfiguration (LoadDirect facade tests). -->
 		<PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.0" />
